@@ -1,0 +1,7 @@
+echo "# Proyectos-aplicaciones-Moviles" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin "C:\Users\SANTIAGO\Documents\ecosistemaMovil2\ecosistemaMovil2"
+ git push -u origin main
